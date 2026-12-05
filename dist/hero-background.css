@@ -1,0 +1,46 @@
+/* Decorative detail stays behind the content and fades before mobile text. */
+.hero{
+  isolation:isolate;
+  background-color:#101311;
+  background-image:radial-gradient(ellipse at 16% 32%,#d9b9740f 0,transparent 58%),linear-gradient(135deg,#1c2019 0%,#101311 52%,#11150f 100%);
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background-image:url("assets/cleaning-silhouette.svg");
+  background-repeat:no-repeat;
+  background-size:auto 118%;
+  background-position:left 48%;
+  opacity:.14;
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 28%,#0007 48%,transparent 67%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 28%,#0007 48%,transparent 67%);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  border-radius:inherit;
+  background:radial-gradient(ellipse at 6% 8%,#ead29a0a,transparent 55%),linear-gradient(0deg,#101311aa,transparent 40%);
+}
+.hero-art::before{background:radial-gradient(ellipse,#c5a04c0c,transparent 65%)}
+.contact{background-image:radial-gradient(ellipse at 0 100%,#d9b9740b,transparent 60%)}
+@media(max-width:720px){
+  .hero{
+    background-image:radial-gradient(ellipse 100% 42% at 50% 8%,#d9b97412,transparent 90%),linear-gradient(155deg,#1b2018 0,#101311 43%);
+  }
+  .hero::before{
+    inset:0 0 auto;
+    height:260px;
+    background-size:auto 320px;
+    background-position:50% 54%;
+    opacity:.16;
+    -webkit-mask-image:linear-gradient(#000 0%,#000 48%,transparent 96%);
+    mask-image:linear-gradient(#000 0%,#000 48%,transparent 96%);
+  }
+  .hero::after{background:linear-gradient(0deg,#101311bb,transparent 62%)}
+}
