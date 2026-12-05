@@ -1,0 +1,10 @@
+backups/
+reference/
+.vercel/
+.env
+.env.*
+node_modules/
+*.log
+__pycache__/
+update-draft.py
+rounding-update.py

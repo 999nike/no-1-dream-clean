@@ -1,0 +1,8 @@
+backups/
+reference/
+.git/
+.codex*/
+node_modules/
+*.log
+*.py
+server.cjs

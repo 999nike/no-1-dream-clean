@@ -1,0 +1,30 @@
+CLEANING WEBSITE RESEARCH — 5 December 2026
+
+Relevant examples reviewed:
+
+Molly Maid — https://www.mollymaid.co.uk/
+Clearly separates cleaning services and makes the local-cleaner enquiry the
+main next step. Useful for us: keep the three customer sectors easy to find.
+
+ABE Cleaning — https://www.abecleaner.com/commercial
+Explains the stages from customer requirements to quotation. Useful for us:
+collect the practical details a cleaning business needs to discuss a site.
+
+GM Facilities — https://gmfacilities.co.uk/services/hotel-housekeeping
+Pairs a hotel-focused enquiry form (including site/postcode) with a service
+outline and common questions. Useful for us: optional postcode and frequency,
+and a short FAQ that answers genuine first-enquiry questions.
+
+Applied to this local draft:
+- Rounded inset hero, approach and contact panels.
+- Rounded photo cards, buttons, menu, form and input controls.
+- Smaller mobile section headings and photo heights to improve proportions.
+- Native expandable FAQ, with business facts limited to confirmed information.
+- Optional postcode and frequency included in the prepared enquiry email.
+- Preserved the full logo above the headline on phones.
+
+Useful future additions when the business can provide the material:
+- Real before/after photos and examples of completed work, with permission.
+- Genuine customer testimonials and links to the original reviews.
+- Confirmed service scope, towns covered, insurance and accreditations.
+No competitor claims, reviews, awards, prices or images were copied.
