@@ -6,6 +6,7 @@
   if (!content || !panel || !launcher) return;
 
   const log = document.querySelector('#help-log');
+  const body = document.querySelector('#help-body');
   const controls = document.querySelector('#help-controls');
   const progress = document.querySelector('#help-progress');
   const enquiryForm = document.querySelector('#enquiry-form');
@@ -29,13 +30,13 @@
   function message(text, sender = 'guide') {
     const node = textElement('p', text, `help-message help-message--${sender}`);
     log.append(node);
-    log.scrollTop = log.scrollHeight;
   }
 
   function resetView(label = '') {
     log.replaceChildren();
     controls.replaceChildren();
     progress.textContent = label;
+    body.scrollTop = 0;
   }
 
   function button(label, action, primary = false) {

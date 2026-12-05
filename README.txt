@@ -47,3 +47,17 @@ Keep premises and frequency values aligned with the enquiry form options.
 The widget uses no AI service, external chatbot account, database or API key.
 Guided answers stay in memory on the page and can be added to the enquiry form.
 No enquiry is sent automatically. Visitors review and send their own email.
+
+VISUAL REFINEMENTS
+The help panel fits its content. Longer steps use one scroll area so the
+question and answer buttons remain together, including on mobile.
+dist/logo-shimmer.css adds a gentle lap around the hero logo every 14 seconds.
+The existing logo image is unchanged. Reduced-motion settings hide the effect.
+
+PENDING HANDOVER ITEMS
+Direct form delivery requires a connected email provider and a verified sender.
+The Resend integration has not been installed; the existing email-draft form
+remains active until setup and a real delivery test are completed.
+Genuine reviews, credentials and team photos need source/owner confirmation.
+Do not add example testimonials, unverified insurance claims or stock photos
+presented as the company's own work.

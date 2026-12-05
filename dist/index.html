@@ -9,6 +9,7 @@
   <link rel="icon" href="assets/logo-57.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="hero-background.css">
+  <link rel="stylesheet" href="logo-shimmer.css">
   <link rel="stylesheet" href="help-widget.css">
   <script src="script.js" defer></script>
   <script src="help-content.js" defer></script>
@@ -25,7 +26,7 @@
   <p class="fullscreen-status" role="status"></p>
   <main id="main">
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-art"><div class="orbit" aria-hidden="true"></div><img class="hero-logo" src="assets/logo-57.png" alt="No.1 Dream Clean Ltd — Premium Cleaning Services" width="1254" height="1254"><p class="art-caption">A clean space.<br><span>A lasting impression.</span></p></div>
+      <div class="hero-art"><div class="orbit" aria-hidden="true"></div><div class="hero-logo-wrap"><img class="hero-logo" src="assets/logo-57.png" alt="No.1 Dream Clean Ltd — Premium Cleaning Services" width="1254" height="1254"><svg class="logo-shimmer" aria-hidden="true" focusable="false" viewBox="0 0 1254 1254"><defs><radialGradient id="logo-glint"><stop stop-color="#fffce6"/><stop offset=".2" stop-color="#ffe7a1" stop-opacity=".9"/><stop offset="1" stop-color="#e8bd61" stop-opacity="0"/></radialGradient></defs><g class="logo-shimmer-orbit"><circle cx="627" cy="52" r="32" fill="url(#logo-glint)"/><path d="M627 32v40m-16-20h32" fill="none" stroke="#fff4cc" stroke-width="2" stroke-linecap="round"/></g></svg></div><p class="art-caption">A clean space.<br><span>A lasting impression.</span></p></div>
       <div class="hero-copy"><p class="eyebrow"><span class="rule"></span> SOUTH YORKSHIRE · COMMERCIAL CLEANING</p><h1 id="hero-title">Your premises.<br>Our pride.<br><em>Highest standards.</em></h1><p class="hero-description">From hotel spaces to busy workplaces and apartment complexes. A clean space makes all the difference.</p><div class="hero-actions"><a class="button gold" href="#contact">Discuss your cleaning</a><a class="phone-link" href="tel:+447498294776"><span>Speak to Bobby</span>07498 294776</a></div></div>
       <div class="hero-bottom"><span>COMMERCIAL &amp; DOMESTIC</span><a href="#services">Explore our cleaning services</a><span>BASED IN SOUTH YORKSHIRE</span></div>
     </section>
@@ -60,9 +61,11 @@
       <div><h2 id="help-title" tabindex="-1">Dream Clean help</h2><p class="help-subtitle">Quick answers &amp; enquiries</p></div>
       <button class="help-close" id="help-close" type="button" aria-label="Close quick help"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     </div>
-    <div class="help-progress" id="help-progress"></div>
-    <div class="help-log" id="help-log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Quick help conversation"></div>
-    <div class="help-controls" id="help-controls"></div>
+    <div class="help-body" id="help-body">
+      <div class="help-progress" id="help-progress"></div>
+      <div class="help-log" id="help-log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Quick help conversation"></div>
+      <div class="help-controls" id="help-controls"></div>
+    </div>
     <div class="help-footer">Prefer to talk? <a id="help-phone" href="tel:+447498294776">Call 07498 294776</a></div>
   </section>
   <button class="help-launcher" id="help-launcher" type="button" aria-label="Open quick help" aria-expanded="false" aria-controls="help-panel" hidden>
