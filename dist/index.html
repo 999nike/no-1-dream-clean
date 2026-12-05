@@ -9,7 +9,10 @@
   <link rel="icon" href="assets/logo-57.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="hero-background.css">
+  <link rel="stylesheet" href="help-widget.css">
   <script src="script.js" defer></script>
+  <script src="help-content.js" defer></script>
+  <script src="help-widget.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -51,5 +54,20 @@
     </section>
   </main>
   <footer><a class="brand" href="#home"><img src="assets/logo-57.png" alt="" width="48" height="48"><span>No.1 Dream<span class="brand-sub">CLEAN LTD</span></span></a><p>Highest standards. Commercial &amp; domestic.</p><span>© <span id="year">2026</span> No.1 Dream Clean Ltd</span></footer>
+  <section class="help-panel" id="help-panel" role="dialog" aria-modal="false" aria-labelledby="help-title" hidden>
+    <div class="help-panel-header">
+      <img src="assets/logo-57.png" alt="" width="42" height="42">
+      <div><h2 id="help-title" tabindex="-1">Dream Clean help</h2><p class="help-subtitle">Quick answers &amp; enquiries</p></div>
+      <button class="help-close" id="help-close" type="button" aria-label="Close quick help"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="help-progress" id="help-progress"></div>
+    <div class="help-log" id="help-log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Quick help conversation"></div>
+    <div class="help-controls" id="help-controls"></div>
+    <div class="help-footer">Prefer to talk? <a id="help-phone" href="tel:+447498294776">Call 07498 294776</a></div>
+  </section>
+  <button class="help-launcher" id="help-launcher" type="button" aria-label="Open quick help" aria-expanded="false" aria-controls="help-panel" hidden>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-8 8H5l-3 2v-7a8 8 0 1 1 18-3Z"/><path d="M7 10h8M7 14h5"/></svg>
+    <span>Quick help</span>
+  </button>
 </body>
 </html>

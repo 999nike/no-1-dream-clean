@@ -39,3 +39,11 @@ build step is required. The production branch is main.
 Private local backups, reference images, environment files and Vercel account
 state are excluded from Git and deployment. The website enquiry form prepares
 an email draft and does not send or store visitor details itself.
+
+QUICK HELP
+The Quick help bubble uses prepared answers and a short enquiry guide.
+Edit dist/help-content.js to update its wording, contacts and premises choices.
+Keep premises and frequency values aligned with the enquiry form options.
+The widget uses no AI service, external chatbot account, database or API key.
+Guided answers stay in memory on the page and can be added to the enquiry form.
+No enquiry is sent automatically. Visitors review and send their own email.
