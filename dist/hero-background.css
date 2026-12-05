@@ -1,11 +1,13 @@
 /* Decorative detail stays behind the content and fades before mobile text. */
 .hero{
+  --hero-rim-gap:14px;
   isolation:isolate;
   background-color:#101311;
   background-image:radial-gradient(ellipse at 16% 32%,#d9b9740f 0,transparent 58%),linear-gradient(135deg,#1c2019 0%,#101311 52%,#11150f 100%);
   padding-bottom:32px;
-  border:1px solid #424738;
-  box-shadow:0 2px 1px #080b08,0 8px 0 #0b0e0b,0 10px 0 #30352b,0 22px 28px -12px #10131160;
+  border:0;
+  /* Inset rings avoid zoom-dependent rounding of physical border widths. */
+  box-shadow:inset 0 0 0 1px #424738,0 2px 1px #080b08,0 8px 0 #0b0e0b,0 10px 0 #30352b,0 22px 28px -12px #10131160;
 }
 .hero::before{
   content:"";
@@ -24,18 +26,20 @@
 .hero::after{
   content:"";
   position:absolute;
-  inset:14px;
+  inset:var(--hero-rim-gap);
   z-index:-1;
   pointer-events:none;
-  border-radius:calc(var(--panel-radius) - 9px);
-  border:1px solid #c5c29c26;
+  /* Concentric curves keep the same centre at every screen size and zoom. */
+  border-radius:max(0px,calc(var(--panel-radius) - var(--hero-rim-gap)));
+  border:0;
   background:linear-gradient(135deg,#ffffff04,transparent 38%,#0000000c),radial-gradient(ellipse at 6% 8%,#ead29a08,transparent 55%),linear-gradient(0deg,#10131180,transparent 40%);
-  box-shadow:inset 1px 1px 1px #e7e5c412,inset -1px -1px 2px #000000a6,3px 5px 9px #00000070,-2px -2px 4px #e4d4a00a;
+  box-shadow:inset 0 0 0 1px #c5c29c26,inset 0 1px 1px #e7e5c412,inset 0 -1px 2px #000000a6,0 0 0 1px #080b0870,0 2px 6px #00000060;
 }
 .hero-art::before{background:radial-gradient(ellipse,#c5a04c0c,transparent 65%)}
 .contact{background-image:radial-gradient(ellipse at 0 100%,#d9b9740b,transparent 60%)}
 @media(max-width:720px){
   .hero{
+    --hero-rim-gap:9px;
     background-image:radial-gradient(ellipse 100% 42% at 50% 8%,#d9b97412,transparent 90%),linear-gradient(155deg,#1b2018 0,#101311 43%);
     padding-bottom:28px;
   }
@@ -49,8 +53,6 @@
     mask-image:linear-gradient(#000 0%,#000 38%,#0006 63%,transparent 92%);
   }
   .hero::after{
-    inset:9px;
-    border-radius:calc(var(--panel-radius) - 6px);
     background:linear-gradient(135deg,#ffffff04,transparent 35%,#0000000c),linear-gradient(0deg,#10131190,transparent 62%);
   }
 }
