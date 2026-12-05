@@ -51,7 +51,8 @@ No enquiry is sent automatically. Visitors review and send their own email.
 VISUAL REFINEMENTS
 The help panel fits its content. Longer steps use one scroll area so the
 question and answer buttons remain together, including on mobile.
-dist/logo-shimmer.css adds a gentle lap around the hero logo every 14 seconds.
+dist/logo-shimmer.css adds a slow 22-second spark around the hero logo rim.
+The spark starts small, gradually grows and fades with a soft golden bloom.
 The existing logo image is unchanged. Reduced-motion settings hide the effect.
 
 PENDING HANDOVER ITEMS
